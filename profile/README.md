@@ -51,11 +51,10 @@ cargo install --git https://github.com/money-toolbelt/m1-cli --locked
 m1f --help
 ```
 
-On macOS, `make install` from a checkout, where a repository has it, also signs the program, so the keychain's permission for it survives an update.
-
-- **Sign-in:** you sign in as yourself, to your own account. Passwords, keys and sessions are kept in your operating system's keychain, or in a file encrypted under a key held there.
+- **Sign-in:** you sign in as yourself, to your own account. Passwords, keys and the tool's own copy of a session are kept in your operating system's keychain, or in a file encrypted under a key held there.
+- **Browser sign-ins:** a tool that signs in through a Chrome window may also keep that Chrome profile on disk, with its cookies, history and cache. Its README says where, and how to avoid keeping one.
 - **Several logins:** a tool that keeps more than one login takes `--profile <name>` to say which.
-- **Scripts and agents:** `--json` prints machine-readable output.
+- **Scripts and agents:** `--json` prints machine-readable output; each README says which commands support it.
 
 ## Unofficial
 
